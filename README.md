@@ -1,20 +1,50 @@
-<h1 align="center">Hi 👋, I'm Vanderlei</h1>
-<h3 align="center">A passionate frontend developer from Brazil</h3>
+# Hi, I'm Vanderlei 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vanderleicatione&label=Profile%20views&color=0e75b6&style=flat" alt="vanderleicatione" /> </p>
+**Senior ServiceNow Developer at Chaintech** · São Paulo, Brazil
 
-- 🌱 I’m currently learning **ReactJs**
+I've worked on the ServiceNow platform since 2020, delivering custom solutions that follow the platform's best practices, from configuration to advanced development. Most of my work is in **Service Portal and Employee Center**: custom portals, widgets and pages built from Figma layouts. I also build **App Engine** apps, **REST integrations** and interfaces with **UI Builder**.
 
-- 📫 How to reach me **vanderleicatione32@gmail.com**
+## Certifications
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/vanderlei-catione-junior/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/vanderlei-catione-junior/" height="30" width="40" /></a>
-</p>
+| ServiceNow certification | Year |
+|---|---|
+| Certified Implementation Specialist – Data Foundations (CMDB and CSDM) · **CIS-DF** | 2026 |
+| Suite Certification – Now Assist for ITSM Pro Plus | 2025 |
+| Suite Certification – Now Assist for HR Service Delivery Pro Plus | 2025 |
+| Certified Implementation Specialist – Human Resources · **CIS-HR** | 2024 |
+| Suite Certification – HR Professional | 2024 |
+| Certified Application Developer · **CAD** | 2022 |
+| Suite Certification – ITSM Professional · **CIS-ITSM** | 2021 |
+| Certified System Administrator · **CSA** | — |
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> </p>
+Plus micro-certifications in Integration Hub, Flow Designer and Now Assist.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=vanderleicatione&show_icons=true&locale=en&layout=compact" alt="vanderleicatione" /></p>
+## Experience
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vanderleicatione&show_icons=true&locale=en" alt="vanderleicatione" /></p>
+| Period | Role | Company |
+|---|---|---|
+| 2026 – now | Senior ServiceNow Developer | Chaintech |
+| 2023 – 2026 | Senior ServiceNow Consultant / Technical Lead | The Cloud People Brazil |
+| 2022 – 2023 | Mid-level ServiceNow Consultant / Technical Lead | The Cloud People Brazil |
+| 2022 | Mid-level ServiceNow Developer / Portal Specialist | Accenture Brazil |
+| 2020 – 2022 | Junior ServiceNow Developer | Organize Cloud Labs (acquired by Accenture) |
+
+At The Cloud People I ran demos and workshops, implemented Employee Center for several clients, built App Engine solutions and complex portals, and mentored junior developers.
+
+## Tech
+
+**ServiceNow:** Service Portal · Employee Center · UI Builder · App Engine · Flow Designer · Integration Hub · REST APIs · GlideRecord · Fluent SDK (now-sdk)
+**Front end:** JavaScript · AngularJS · HTML · CSS / SCSS · Figma
+
+## Public projects
+
+- [frontend-challenges](https://github.com/vanderleicatione/frontend-challenges): front-end challenges from 2020–2023 (Frontend Mentor and studies), each one live on [GitHub Pages](https://vanderleicatione.github.io/frontend-challenges/).
+- [epg-agregador](https://github.com/vanderleicatione/epg-agregador): builds a small XMLTV TV guide with channel logos every 6 hours with GitHub Actions and publishes it on GitHub Pages.
+
+## Education
+
+Associate degree in Systems Analysis and Development, Centro Universitário FMU (2019 – 2021).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/vanderlei-catione-junior/) · vanderleicatione32@gmail.com
